@@ -65,11 +65,8 @@
         ]
     },
     "Flag_限时翻格活动": {
-        "recognition": "OCR",
-        "expected": [
-            "指尖",
-            "甜心"
-        ],
+        "recognition": "TemplateMatch",
+        "template": "TimeLimitedEvent/翻格_逍遥游.png",
         "post_delay": 3000,
         "roi": [
             18,
@@ -104,11 +101,8 @@
     },
     "Click_限时翻格活动": {
         "action": "Click",
-        "recognition": "OCR",
-        "expected": [
-            "指尖",
-            "甜心"
-        ],
+        "recognition": "TemplateMatch",
+        "template": "TimeLimitedEvent/翻格_逍遥游.png",
         "post_delay": 2500,
         "roi": [
             18,
@@ -123,7 +117,7 @@
     "Click_获取代币_限时翻格活动": {
         "action": "Click",
         "recognition": "TemplateMatch",
-        "template": "TimeLimitedEvent/领取代币入口图案.png",
+        "template": "TimeLimitedEvent/翻格_逍遥游_领取代币入口图案.png",
         "post_delay": 2000,
         "roi": [
             20,
