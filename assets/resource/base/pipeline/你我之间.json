@@ -466,10 +466,10 @@
             44
         ],
         "next": [
-            "Click_工作_完成打卡"
+            "Click_确认打卡_完成打卡"
         ]
     },
-    "Click_工作_完成打卡": {
+    "Click_确认打卡_完成打卡": {
         "action": "Click",
         "focus": {
             "Node.Recognition.Succeeded": "<span style=\"color:Limegreen\">习惯打卡完成</span>"
