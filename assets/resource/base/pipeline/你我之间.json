@@ -415,11 +415,11 @@
         "pre_delay": 800,
         "post_delay": 1500,
         "roi": [
-            358,
+            349,
             163,
-            72,
+            92,
             810
-        ], // 只取「NICE」贴纸所在的一列(x 358~430)
+        ], // 只取「NICE」贴纸所在的一列(x 349~441)
         "next": [
             "返回你我之间首页_完成打卡"
         ]
@@ -474,17 +474,16 @@
         "focus": {
             "Node.Recognition.Succeeded": "<span style=\"color:Limegreen\">习惯打卡完成</span>"
         },
-        "recognition": "OCR",
-        "expected": [
-            "工作"
-        ],
+        "recognition": "TemplateMatch",
+        "template": "好感/你我之间打卡.png",
+        "green_mask": true,
         "pre_delay": 800,
         "post_delay": 1500,
         "roi": [
-            52,
-            653,
-            615,
-            479
+            50,
+            512,
+            158,
+            173
         ],
         "next": [
             "Mark_你我之间_Done"
