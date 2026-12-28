@@ -21,8 +21,8 @@ on:
 
 env:
   MaaFw_version: v6.0.0
-  MFAA_version: v2.16.2
-  MXU_version: v2.8.0
+  MFAA_version: v2.17.0
+  MXU_version: v2.13.1
   app_name: MaaTOT
 
 jobs:
