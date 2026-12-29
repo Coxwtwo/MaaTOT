@@ -225,6 +225,12 @@
                     "option": [
                         "夏彦心玥思绪残影关卡"
                     ]
+                },
+                {
+                    "name": "回响",
+                    "option": [
+                        "夏彦回响思绪残影关卡"
+                    ]
                 }
             ]
         },
@@ -2430,6 +2436,25 @@
                             "expected": "14"
                         }
                     }
+                },
+                {
+                    "name": "21-05",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-05"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -2625,6 +2650,25 @@
                         },
                         "Click_进入异常关卡": {
                             "expected": "20-05"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
+                },
+                {
+                    "name": "21-05",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-05"
                         },
                         "Flag_异常关卡列表最下端": {
                             "expected": "8"
@@ -3287,6 +3331,25 @@
                             "expected": "8"
                         }
                     }
+                },
+                {
+                    "name": "21-07",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-07"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -3561,6 +3624,25 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                },
+                {
+                    "name": "21-07",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-07"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
@@ -3858,6 +3940,25 @@
                             "expected": "8"
                         }
                     }
+                },
+                {
+                    "name": "21-06",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-06"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -4149,6 +4250,25 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                },
+                {
+                    "name": "21-06",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-06"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
@@ -4663,6 +4783,25 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                },
+                {
+                    "name": "21-01",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-01"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
@@ -5223,6 +5362,25 @@
                             "expected": "9"
                         }
                     }
+                },
+                {
+                    "name": "21-01",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-01"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -5735,6 +5893,25 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                },
+                {
+                    "name": "21-02",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-02"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
@@ -6295,6 +6472,25 @@
                             "expected": "9"
                         }
                     }
+                },
+                {
+                    "name": "21-02",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-02"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -6807,6 +7003,25 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                },
+                {
+                    "name": "21-03",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-03"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
@@ -7367,6 +7582,25 @@
                             "expected": "9"
                         }
                     }
+                },
+                {
+                    "name": "21-03",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-03"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
                 }
             ]
         },
@@ -7541,6 +7775,50 @@
                         },
                         "Flag_异常关卡列表最上端": {
                             "expected": "9"
+                        }
+                    }
+                }
+            ]
+        },
+        "夏彦回响思绪残影关卡": {
+            "type": "select",
+            "label": "回响",
+            "cases": [
+                {
+                    "name": "21-04",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-04"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
+                        }
+                    }
+                },
+                {
+                    "name": "21-08",
+                    "pipeline_override": {
+                        "Click_选择主线篇章": {
+                            "expected": "亚宁篇"
+                        },
+                        "Click_进入异常副本": {
+                            "recognition": "TemplateMatch",
+                            "template": "Debate/E21P1.png",
+                            "threshold": 0.93
+                        },
+                        "Click_进入异常关卡": {
+                            "expected": "21-08"
+                        },
+                        "Flag_异常关卡列表最下端": {
+                            "expected": "8"
                         }
                     }
                 }
